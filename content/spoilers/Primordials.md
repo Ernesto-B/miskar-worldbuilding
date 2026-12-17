@@ -22,6 +22,8 @@ aliases:
 - Their power is not only physical and martial. It covers knowledge, elements, concepts, and creation.
 - Each is allied to its own domain or element, not to other Primordials as a rule. The world is large and each carved out a piece, so there were no conflicts between them in the ancient ages.
 - A Primordial that feels its domain or interests are threatened will defend them.
+- The Great Gods displaced the Primordials. Most have since lost their power because they no longer have believers or subjects.
+- During or after the War of Night, the majority were buried and pinned using the freshly fallen Titans. They remain so today. Only about 15–20 of the more powerful ones are still "alive".
 - Only a few turned hostile. They are not a united faction, and most stayed out of the war.
 - In the First and Second Ages, the Order and the Great Gods try to erase every record of them. Their names and contributions fade.
 - People still meet forces that nature cannot explain. Knowledge of the Primordials is rare in the Second Age, so people name and worship these forces anew (e.g. the [[The Three Pillars#The Sea Pillar|Sea Pillar]]), not knowing they are renaming the oldest of beings.

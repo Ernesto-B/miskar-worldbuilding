@@ -5,9 +5,10 @@ Start here. Pages under `content/` are published to the website; everything else
 ## World (published)
 [[content/index|DM Portal]] lists every region, system and NPC page.
 
-## History and canon (published, marked as spoilers)
+## History and canon (published; all but Common Knowledge are marked as spoilers)
 | Looking for | Page |
 |---|---|
+| Where the campaign is going | [[Campaign Direction]] |
 | What happened when, and open conflicts | [[Miskar Timeline]] |
 | First Age, full truth | [[Miskar First Age]] |
 | First Age, what people in-world know | [[Miskar First Age - Common Knowledge]] |

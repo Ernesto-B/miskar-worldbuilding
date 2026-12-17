@@ -1,15 +1,12 @@
 ---
-title: "⚠ SPOILERS: Miskar First Age - Common Knowledge"
+title: "Miskar First Age - Common Knowledge"
 type: world
 region: global
 status: canon
-tags: [spoilers]
+tags: []
 aliases:
-  - Miskar First Age - Common Knowledge
+  - Common Knowledge
 ---
-
-> [!danger] SPOILERS: players, stop here
-> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
 
 Below is an **in-world historical account**, written as if compiled by a learned **HUMAN** scholar of the Second Age.  
 It is intentionally incomplete, cautious in tone, and shaped by what a well-educated reader in Miskar would be _permitted_ and _able_ to know.
@@ -26,9 +23,9 @@ _as preserved in the annals of the Second Age_
 ---
 
 ## On the Dawn of the First Age
-The [[Miskar First Age|First Age]] of Miskar is remembered as an era of light, order, and rising peoples. The sun and stars shone without obstruction, and the world unfolded beneath them in balance. Kingdoms rose where land was fertile, halls were carved where stone was strong, and forests were tended rather than conquered.
+The First Age of Miskar is remembered as an era of light, order, and rising peoples. The sun and stars shone without obstruction, and the world unfolded beneath them in balance. Kingdoms rose where land was fertile, halls were carved where stone was strong, and forests were tended rather than conquered.
 
-The peoples of Miskar spread, and lived without magic as we now know it. Steel, craft, and courage defined the age. Conflict existed, as it always has, but wars were limited in scope. Despite the peoples of Miskar being composed of so many races: humans, elves, [[Miskar Races#WOOD ELVES|wood elves]], [[Miskar Races#DROW|drow]], [[Miskar Races#DWARVES|dwarves]], [[Miskar Races#HALFLINGS|halflings]], [[Miskar Races#TIEFLINGS|tieflings]], [[Miskar Races#GOLIATHS|goliaths]], and the cursed [[Miskar Races#DRAGONBORN|dragonborn]], no threat yet sought the unmaking of the world itself.
+The peoples of Miskar spread, and lived without magic as we now know it. Steel, craft, and courage defined the age. Conflict existed, as it always has, but wars were limited in scope. Despite the peoples of Miskar being composed of so many races: humans, elves, wood elves, drow, dwarves, halflings, tieflings, goliaths, and the cursed dragonborn, no threat yet sought the unmaking of the world itself.
 
 The heavens were revered, not merely as distant wonders, but as signs of order. The sun was life. The stars were guidance. Cloud and rain were seen as passing trials, not omens of doom.
 
@@ -126,7 +123,7 @@ Judgement for what, scholars have never agreed.
 ---
 
 ## On Memory and Silence
-Much of the First Age has been lost, not only to time, but to careful preservation. The [[Second Age Fault Lines|Celestial Order]] maintains the most complete records, though even these are known to be curated.
+Much of the First Age has been lost, not only to time, but to careful preservation. The Celestial Order maintains the most complete records, though even these are known to be curated.
 
 Some truths survive in fragmentary form. Others linger only in songs, ruins, or whispered traditions.
 

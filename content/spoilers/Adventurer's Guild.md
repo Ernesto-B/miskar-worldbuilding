@@ -153,7 +153,7 @@ Even people who dislike the Guild tend to accept Emberhold as something you do n
 ## 5) Leadership: Aldridge Avalaron and the Guildmaster’s Reality
 
 ### 5.1 The Guildmaster
-**Aldridge Avalaron** is the current Guildmaster and the human Empyrean Hero who returned from Silent Exile.
+**Aldridge Avalaron** is the current Guildmaster and the Empyrean Hero, an incarnation of one of the gods, who returned from Silent Exile.
 
 Foundational truths:
 - He is extremely old, near the end of his life.

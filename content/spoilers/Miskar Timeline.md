@@ -92,6 +92,7 @@ Source: Miskar First Age §0, §1.4
 - 💡 Refugees flee north and occupy ancient halls at [[The Frostlands#The Halls of Valkyrn|Valkyrn]] (Frostlands).
 
 ### The end of the Age (2962 FA)
+- 🔒 During or after the War of Night, most Primordials are buried and pinned using the freshly fallen Titans. Only about 15–20 remain "alive".
 - The **Five Heroes** strike Thaurûn a lethal blow. He does not die, and retreats into Amon Gûl.
 - 🔒 The Empyrean Hero realizes Thaurûn is an incarnation of one of the Great Gods.
 - The Grey recedes everywhere except around Amon Gûl. Its hosts scatter into deep places.
@@ -118,7 +119,7 @@ Source: Miskar First Age §0, §1.4
 | ~700 SA | Floatstone technology is in its early stages (Floatstone). |
 | Unknown | Aldridge Avalaron, the Empyrean Hero, returns from exile and becomes Guildmaster (Adventurer's Guild). |
 
-### The present (year not yet set)
+### The present (the campaign starts in 801 SA)
 - **Amon Gûl:** the Grey is still dense there and slowly spreading.
 - **Guild:** Aldridge is near the end of his life, with a sealed Testament and a succession crisis coming.
 - **Solanthis:** the Crown appears less often and the High Cardinals are divided.
@@ -152,4 +153,4 @@ Source: Miskar First Age §0, §1.4
 8. **Frostlands:** a former elven kingdom unmade by magic (Miskar Lands) or ancient ice with no such kingdom (Frostlands).
 9. **Labyrinth:** older than the First Age (Miskar Lands) or a collapsed floatstone mine ([[Aetheris Isles#Vorynth Island|Vorynth]]). These may be two different labyrinths.
 10. **2520 FA** is labeled "late Long Dimming" but falls 43 years into a 475-year span.
-11. **Choirless Cathedral:** founded "early Second Age" but silent for only 300 years, which does not fit a present near 700 SA.
+11. **Choirless Cathedral:** founded "early Second Age" but silent for only 300 years, which does not fit a present of 801 SA.

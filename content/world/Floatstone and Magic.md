@@ -38,7 +38,7 @@ An extremely valuable mineral found only in the [[Aetheris Isles]], mined from f
 ### Impact on Society
 
 - Economy: Drives trade monopolies and black-market demand for purified weapons.
-- Warfare: Floatstone-based gear enables aerial tactics. This technology is in the beginnings of its invention in the year 700 [[second-age| Second Age (SA)]].
+- Warfare: Floatstone-based gear enables aerial tactics. This technology is in the beginnings of its invention in the year 700 [[second-age| Second Age (SA)]]. By 801 SA it is just beginning to take hold in the world, with airships and the like.
 
 ### Dangers & Consequences
 

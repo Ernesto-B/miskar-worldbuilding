@@ -26,6 +26,7 @@ aliases: []
 Sea route: [[Black Tides]]
 
 ## World
+- [[Miskar First Age - Common Knowledge|The First Age: what everyone knows]]
 - [[Floatstone and Magic]]
 - [[The Three Pillars]]
 - [[The War of Falling Stars]]
@@ -45,9 +46,9 @@ Sea route: [[Black Tides]]
 > [!danger] Players, stop here
 > Everything listed below reveals hidden truths about the world.
 
+- [[Campaign Direction]]
 - [[Miskar Timeline]]
 - [[Miskar First Age]]
-- [[Miskar First Age - Common Knowledge]]
 - [[Second Age Fault Lines]]
 - [[Primordials]]
 - [[Miskar Races]]
