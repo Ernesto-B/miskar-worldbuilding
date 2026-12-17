@@ -28,6 +28,7 @@ Miskar is a world of fanatical faith and failing safeguards. A [[Second Age Faul
 - Every act of magic puts a hairline crack in the Seal.
 - One of the three Great Gods reincarnated as Thaurûn, and the Celestial Crown knows that his nature is not what doctrine claims.
 - The Crown believes control is better than truth, so the Order curates history and licenses magic.
+- Both the Order and the Great Gods want to stay in power and allow no rivals. They heavily censor any knowledge of the past, above all of the Primordials and the Seal, and prosecute anyone who uses magic without a license.
 - Behind the Seal, on the far side of the Rift, are the **Exarchs**: truly evil gods, the final threat. They make every earlier threat look small.
 
 The Exarchs are not one faction. Each has its own armies, and they are constantly at war with one another.
@@ -45,6 +46,8 @@ The Order forbids magic because of the Seal, so it experiments with other ways t
 
 ## The Breaking of the Seal
 A seemingly serious quarrel between the Primordials and the Great Gods leads to the Seal breaking. The break opens the Great Rift between planes (equivalents of the D&D planes), and the Exarchs gain a foothold in Miskar.
+
+Breaking the Seal would also make everyone considerably more powerful, to the point where some might be able to challenge the Great Gods (the newer gods, who displaced the Primordials).
 
 **Ideally the party causes it.** In a last stand against a very difficult boss, they set off a magical nova. It is the only way to win, and it breaks the Seal along with everything else.
 
