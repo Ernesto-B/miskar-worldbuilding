@@ -8,7 +8,7 @@ created: 2026-07-06
 ## Identity
 **Full Name:** 
 **Nickname / Alias:**  Sam (alias)
-**Faction / Affiliation:**  [[Heretics]]
+**Faction / Affiliation:**  Heretics
 **Role / Occupation:**  
 
 ## Signature Phrase

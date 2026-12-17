@@ -775,7 +775,7 @@ Old soldiers recognize it as a First Age retreat signal.
     
 - A sunken church contains records of Nocturne.
     
-- [[Heretics]] use bell tones to guide people through fog.
+- Heretics use bell tones to guide people through fog.
     
 - Soldiers stationed there are forgetting their own names.
     

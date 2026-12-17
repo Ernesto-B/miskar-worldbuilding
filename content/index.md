@@ -31,9 +31,6 @@ Sea route: [[Black Tides]]
 - [[The Three Pillars]]
 - [[The War of Falling Stars]]
 
-## People
-- [[Heretics]]
-
 ## Where to Start
 - **Casters:** [[Floatstone and Magic]], [[The Three Pillars]], [[Coast of Iyresa#The Hollow Flame|The Hollow Flame]].
 - **Crafters:** [[Black Tides]] shipping lanes, [[Coast of Iyresa#Port Phyrella|Port Phyrella]] markets, [[Aetheris Isles#Floatstone Towers|Floatstone Towers]], [[Aetheris Isles#Westreach Port|Westreach Port]].
