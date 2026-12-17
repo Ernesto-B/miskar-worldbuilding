@@ -13,7 +13,7 @@ This is not player-facing. It includes truths the public does not know.
 
 ### The World’s Metaphysical Structure
 - Miskar is governed by three Great Gods who currently rule the world’s cosmology and are the objects of mainstream worship.
-- Beneath them exists an older divine layer, the Old Gods. Their existence and influence is later suppressed, distorted, or denied by the Celestial Order.
+- Beneath them exists an older divine layer, the [[Primordials]]: a great many beings, each bound to its own domain or element rather than to one another. Their existence and influence is later suppressed, distorted, or denied by the [[Second Age Fault Lines|Celestial Order]]. Only a few turn hostile, to defend domains and interests they see as threatened.
 - Magic exists as a primal force that was sealed away by the Great Gods. The public does not know this in the First Age.
 - The Seal is not simply a lock on spells. It is a binding structure that prevents something greater from returning fully. Magic usage interacts with the Seal.
 
@@ -37,9 +37,9 @@ This is not player-facing. It includes truths the public does not know.
 
 ### The Central Antagonists
 - **Thaurûn the Starless**, an aasimar, reincarnation of one of the Great Gods, commander of the Grey’s organized hosts.
-- **Vorkul the Eclipse**, a dragon empyrean of the Old Gods. The largest and greatest dragon to ever exist in Miskar.
+- **Vorkul the Eclipse**, a dragon empyrean of Primordial origin. The largest and greatest dragon to ever exist in Miskar.
 - **Angoleth, the Shadow Grafter**, a fallen elf, a maker of warped life through the Grey.
-- **Caelreth the Darkeater**, elevated and controlled by the Old Gods, loyal to Thaurûn but also a contingency against him should he fail to align with the Old God's objectives. Feeds and thrives on dread of enemies. 
+- **Caelreth the Darkeater**, elevated and controlled by a few hostile Primordials, loyal to Thaurûn but also a contingency against him should he fail to serve their interests. Feeds and thrives on dread of enemies. 
 - **The Veiled**, seven Grey-decayed oathbound servants of Caelreth. They are past kings and champions of Miskar. Caelreth plus the seven forms a company of eight.
 - **Balors**, deep-born entities allied with Thaurûn by shared hatred of sunlight rather than loyalty. Mostly unaffiliated except in the War of Night.
 - Additional captains exist, including **Rivorn the Dread**, the necromancer who targets the underground realms during the War of Night.
@@ -50,7 +50,7 @@ Five individuals become the final, defining counterforce of the First Age:
 - Another becomes an Oathbreak ancestor.
 - Another becomes revered but misunderstood.
 - The fates of the remaining two are unknown or intentionally undocumented.
-- One of the Five Heroes is dragonborn.
+- One of the Five Heroes is [[Miskar Races#DRAGONBORN|dragonborn]].
 
 ---
 
@@ -63,7 +63,7 @@ This period is defined by stability, settlement, and cultural divergence.
 
 Important clarification: the world was not “unexplored.” The habitable world is substantially known. Trade routes, settlement zones, major mountain ranges, river basins, and coastlines are familiar to the peoples of Miskar. Unknown regions exist, but the core habitable sphere is mapped enough to support multiple civilizations.
 
-The “mystery” of the world is not geographic ignorance. It is metaphysical ignorance. Peoples do not understand the deeper architecture of divinity, the Old Gods, or the Seal.
+The “mystery” of the world is not geographic ignorance. It is metaphysical ignorance. Peoples do not understand the deeper architecture of divinity, the Primordials, or the Seal.
 
 ### 1.2 Magic Does Not Exist as a Public Force
 - There is no spellcasting tradition.
@@ -78,9 +78,9 @@ The “mystery” of the world is not geographic ignorance. It is metaphysical i
 - The later Celestial Order has conceptual roots here, but it does not yet exist as a unified global institution.
 
 ### 1.4 The Hidden Reality of the Great Gods
-- The Great Gods have already displaced the Old Gods by the opening of the First Age.
+- The Great Gods have already displaced the Primordials by the opening of the First Age.
 - The Great Gods have already bound magic with the Seal.
-- The Great Gods have already manipulated baseline perceptions across peoples, including instinctive stigma toward certain Old God-associated races, particularly dragonborn.
+- The Great Gods have already manipulated baseline perceptions across peoples, including instinctive stigma toward certain Primordial-made races, particularly dragonborn.
 - This bias is present as a “natural feeling” in many hearts, not as a rational doctrine. It will later be sharpened into law and theology in the Second Age.
 
 ---
@@ -195,7 +195,7 @@ They can kill hosts. They cannot end the condition that produces the hosts. This
 ### 4.1 What Actually Happens, Canon Truth
 - The Great Gods loosen the Seal because their world is being destroyed.
 - This is not altruism. It is preservation.
-- The Great Gods are forced to empower mortals because the alternative is the Old Gods and their chosen instruments reclaiming the world through unmaking.
+- The Great Gods are forced to empower mortals because the alternative is a few hostile Primordials and their chosen instruments reclaiming the world through unmaking.
 - The loosening is imperfect. It may have been sabotaged or vandalized. This is intentionally ambiguous in canon for now.
 
 ### 4.2 What Mortals Experience
@@ -265,7 +265,7 @@ It has:
 - deliberate terror campaigns
 - strategic goals beyond slaughter
 
-This is where Caelreth’s role as Old God-controlled contingency becomes relevant.  
+This is where Caelreth’s role as a Primordial-controlled contingency becomes relevant.  
 Thaurûn is the commander. Caelreth is the weapon that also watches him.
 
 The Veiled exist as the “perfect servants,” no longer independent minds.
@@ -299,7 +299,7 @@ Key features to establish:
 This is when Balors appear on the surface in the only recorded mass emergence, but they do not serve Thaurûn out of loyalty. Instead, they act because:
 - sunlight is suppressed
 - the surface becomes temporarily tolerable
-- hatred aligns them with the Old Gods’ side
+- hatred aligns them with the hostile Primordials
 
 ### 6.3 The Siege of Amon Gûl
 The final years are defined by repeated attempts to contain or strike Amon Gûl.
@@ -382,7 +382,7 @@ Magic remains in the world because the Seal is not re-secured.
 
 However:
 - the public does not know that magic use weakens the Seal further
-- the Celestial Crown and only a few of the highest cardinals know the cost
+- the [[Solanthis#1. The Celestial Crown|Celestial Crown]] and only a few of the highest cardinals know the cost
 - the Celestial Order will later build licensing doctrine to reduce magic usage and preserve control
 
 ### 7.4 The Celestial Order’s Seed

@@ -1,7 +1,7 @@
 # The Adventurer’s Guild of Miskar (DM-Only System Dossier)
 
 ## 0) Purpose of this document
-This dossier exists to give you a single authoritative “source of truth” for how the Adventurer’s Guild functions as a **world-scale institution** in the Second Age, how it sustains legitimacy across nations, how it interacts with the Celestial Order, and why its internal tensions can plausibly become one of the primary engines of the campaign.
+This dossier exists to give you a single authoritative “source of truth” for how the Adventurer’s Guild functions as a **world-scale institution** in the Second Age, how it sustains legitimacy across nations, how it interacts with the [[Second Age Fault Lines|Celestial Order]], and why its internal tensions can plausibly become one of the primary engines of the campaign.
 
 ---
 
@@ -81,7 +81,7 @@ Why it matters:
 The Guild is **not a centralized empire**. It is federated:
 - Each region has its own branches, charters, and local leadership.
 - There is a shared doctrine and shared standards.
-- Emberhold (the Guild's headquarters) anchors legitimacy, but it does not micromanage every decision.
+- [[Ghrathmark#2. Emberhold|Emberhold]] (the Guild's headquarters) anchors legitimacy, but it does not micromanage every decision.
 
 This federation is intentional because:
 - single-point central control is vulnerable to capture by the Celestial Order or a nation
@@ -108,7 +108,7 @@ Emberhold is the neutral anchor of the Guild’s legitimacy and continuity. It i
 
 ### 4.2 Why Emberhold can exist at all
 **Common explanation: Battle Memory.**  
-Emberhold sits on ground soaked in the memory of a First Age stand. The story everyone repeats:
+Emberhold sits on ground soaked in the memory of a [[Miskar First Age|First Age]] stand. The story everyone repeats:
 - “Here the line held when the world was failing.”
 - “Here the Grey broke.”
 - “Here something in the land remembers defiance.”
@@ -294,10 +294,10 @@ People conclude:
 
 ---
 
-## 8) The Old-God-Touched Starfall (Subtle Corruption Vector)
+## 8) The Primordial-Touched Starfall (Subtle Corruption Vector)
 
 ### 8.1 Not a servant, not a cultist
-This Starfall is not consciously loyal to Old Gods.
+This Starfall is not consciously loyal to any [[Primordials|Primordial]].
 
 They are:
 - drawn

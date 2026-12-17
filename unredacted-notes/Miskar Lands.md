@@ -5,7 +5,7 @@ Below is a **worldbuilder-facing reference document**. This is not written for p
 # The Lands of Miskar
 
 ## A Worldbuilder’s Reference to Biomes, Scars, and Surviving Places
-This document describes the major biomes and region-types of Miskar as they exist after the First Age and into the Second Age. Each biome is defined not only by geography, but by **how it was shaped by the Long Dimming, the War of Night, and the presence or absence of the Grey**.
+This document describes the major biomes and region-types of Miskar as they exist after the [[Miskar First Age|First Age]] and into the Second Age. Each biome is defined not only by geography, but by **how it was shaped by the Long Dimming, the War of Night, and the presence or absence of the Grey**.
 
 Where applicable, notes are included on how each region creates ongoing tension in the Second Age.
 
@@ -27,7 +27,7 @@ These lands were heavily contested during the Long Dimming and the War of Night 
 ### Second Age Condition
 - Densely populated.
 - Heavily governed.
-- Most strongly influenced by the Celestial Order.
+- Most strongly influenced by the [[Second Age Fault Lines|Celestial Order]].
 - Many cities are literally built over First Age graves.
 
 ### Narrative Tension
@@ -55,7 +55,7 @@ These forests were never urbanized in the conventional sense. Instead, they cont
 - Others were isolated and preserved by sacrifice.
 
 ### Second Age Tension
-- Wood elves believe recovery requires dispersion, forgetting, and time.
+- [[Miskar Races#WOOD ELVES|Wood elves]] believe recovery requires dispersion, forgetting, and time.
 - Elves believe recovery requires cataloguing, guarding, and restoration.
 - Neither philosophy can fully dominate without risking disaster.
 
@@ -89,7 +89,7 @@ These bones cast permanent shadows that create microclimates where life can pers
 ## High Mountain Ranges
 
 ### Overview
-Towering mountain chains form natural borders and barriers. They are harsh, vertical environments dominated by dwarves, goliaths, and sealed ruins from the First Age.
+Towering mountain chains form natural borders and barriers. They are harsh, vertical environments dominated by [[Miskar Races#DWARVES|dwarves]], [[Miskar Races#GOLIATHS|goliaths]], and sealed ruins from the First Age.
 
 ### First Age Role
 - Served as natural chokepoints against the Grey.
@@ -110,7 +110,7 @@ Towering mountain chains form natural borders and barriers. They are harsh, vert
 ## Subterranean Megastructures
 
 ### Overview
-An interconnected network of dwarven halls, drow cities, ancient tunnels, and deep scars in the world’s crust.
+An interconnected network of dwarven halls, [[Miskar Races#DROW|drow]] cities, ancient tunnels, and deep scars in the world’s crust.
 
 These structures are not uniform. Some are ordered and engineered. Others are organic, fungal, or chaotic.
 

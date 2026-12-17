@@ -14,7 +14,7 @@ It intentionally over-explains motivations and consequences.
 ## DRAGONBORN
 
 ### Origins and Metaphysical Status
-Dragonborn are among the **first intelligent races** created in Miskar, shaped directly by the Old Gods before the Great Gods assumed control. This origin has been deliberately obscured through divine manipulation, cultural erasure, and engineered instinctual aversion in other races.
+Dragonborn are among the **first intelligent races** created in Miskar, shaped directly by a powerful [[Primordials|Primordial]] before the Great Gods assumed control. This origin has been deliberately obscured through divine manipulation, cultural erasure, and engineered instinctual aversion in other races.
 
 Dragonborn themselves do not consciously know their origin. However, they possess a persistent intuition that the world’s dominant cosmology is incomplete or dishonest. This manifests as:
 - distrust of absolute religious authority
@@ -51,10 +51,10 @@ Dragonborn contributions during the Long Dimming and War of Night were decisive:
 - Aerial suppression of Grey hosts.
 - Holding remote theaters where no other race could arrive in time.
 
-They felt the pull of the Old Gods during the conflict. Most resisted it consciously, choosing solidarity with the peoples of Miskar despite persecution.
+They felt the pull of the hostile Primordials during the conflict. Most resisted it consciously, choosing solidarity with the peoples of Miskar despite persecution.
 
 ### Post-War and Second Age Outlook
-Dragonborn emerge from the First Age with:
+Dragonborn emerge from the [[Miskar First Age|First Age]] with:
 - grudging recognition
 - unspoken resentment from others
 - increasing legal and cultural restrictions
@@ -63,7 +63,7 @@ Second Age discrimination intensifies due to:
 - association with Vorkul the Eclipse
 - fear of flight near celestial bodies
 - jealousy of innate power
-- refusal to submit to the Celestial Order
+- refusal to submit to the [[Second Age Fault Lines|Celestial Order]]
 
 Dragonborn respond by retreating into isolation, selective alliances, and guarded neutrality.
 
@@ -367,7 +367,7 @@ They remilitarize faster than any race.
 ## TIEFLINGS
 
 ### Origin and Ambiguity
-Tieflings were created by the Old Gods but left unpurged due to fragmentation.
+Tieflings were created by the Primordials but left unpurged due to fragmentation.
 
 ### Magical Aptitude
 Tieflings are **extremely magical**.

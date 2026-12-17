@@ -120,7 +120,7 @@ This bloc produces progress _and_ catastrophe.
 - Too attractive to forces beyond control.
 
 **Who gravitates here:**
-- Wood elves
+- [[Miskar Races#WOOD ELVES|Wood elves]]
 - Some goliath clans
 - Remote communities
 - Scarred regions that survived alone
@@ -148,7 +148,7 @@ These are the people who survive when everything else burns again.
 - A symptom, not the cause.
 
 **Who gravitates here:**
-- Dragonborn
+- [[Miskar Races#DRAGONBORN|Dragonborn]]
 - Dimmed peoples
 - Certain scholars, exiles, and veterans
 
@@ -191,11 +191,11 @@ The Crown governs while knowing the system is unsustainable.
 **What They Know:**
 - Magic has a cost.
 - The Seal is fragile.
-- The First Age narrative is incomplete.
+- The [[Miskar First Age|First Age]] narrative is incomplete.
 
 **What They Do Not Know (or Deny):**
 - The full implications of Thaurûn’s nature.
-- The depth of Old God influence.
+- The depth of [[Primordials|Primordial]] influence.
 
 **Role:**  
 They translate divine anxiety into policy.
