@@ -32,7 +32,6 @@ Sea route: [[Black Tides]]
 - [[The War of Falling Stars]]
 
 ## People
-- [[npcs/index|NPCs]]
 - [[Heretics]]
 
 ## Where to Start

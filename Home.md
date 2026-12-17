@@ -23,4 +23,5 @@ Start here. Pages under `content/` are published to the website; everything else
 - Prep: [[Quest Creation Guide]], [[Narrating Effectively]], [[Running Combat for Large Parties]], [[Proactive Roleplaying]]
 - Notes to self: [[Things to Improve]], [[Worldbuilding Brainstorming]], [[Faction Reputation]]
 - One-shots: [[Thneedville]], [[Magic School]]
+- NPCs (not on the website): [[Riven - Hidden|Riven]], [[Sam]]
 - Templates live in the `Templates/` folder.
