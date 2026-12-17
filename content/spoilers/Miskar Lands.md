@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Miskar Lands"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Miskar Lands
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 Below is a **worldbuilder-facing reference document**. This is not written for players. It is meant to be something you can repeatedly return to when designing regions, conflicts, factions, adventures, and maps.
 
 ---

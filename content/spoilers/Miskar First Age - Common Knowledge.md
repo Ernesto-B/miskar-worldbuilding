@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Miskar First Age - Common Knowledge"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Miskar First Age - Common Knowledge
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 Below is an **in-world historical account**, written as if compiled by a learned **HUMAN** scholar of the Second Age.  
 It is intentionally incomplete, cautious in tone, and shaped by what a well-educated reader in Miskar would be _permitted_ and _able_ to know.
 

@@ -7,6 +7,9 @@ tags: [location, region]
 aliases: [Solanthis]
 ---
 
+> [!warning] Contains DM spoilers
+> Parts of this page reveal hidden truths about this region.
+
 **Related Regions:** [[Ghrathmark]] · [[Aldenmere]] · [[Ossia]] · [[Valdrath]]
 
 **Religion:** [[The Three Pillars]] (Celestial Order — seat of power)

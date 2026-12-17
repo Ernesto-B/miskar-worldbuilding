@@ -1,4 +1,15 @@
-# Miskar Timeline
+---
+title: "⚠ SPOILERS: Miskar Timeline"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Miskar Timeline
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
 
 **DM only.** This is the index of Miskar's history. Details live in the linked docs.
 

@@ -7,6 +7,9 @@ tags: [location, region]
 aliases: [Ossia]
 ---
 
+> [!warning] Contains DM spoilers
+> Parts of this page reveal hidden truths about this region.
+
 **Related Regions:** [[Aldenmere]] · [[Valdrath]] · [[Solanthis]] · [[Ghrathmark]]
 
 **Notable Sites:** [[Black Tides]] (north coast access via [[Aetheris Isles]])

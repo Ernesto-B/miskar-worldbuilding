@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Second Age Fault Lines"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Second Age Fault Lines
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 Below is a **clean, authoritative worldbuilder reference** that walks through the three steps in sequence. This is **structural canon** you will build stories, factions, and maps from.
 
 ---

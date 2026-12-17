@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Miskar Races"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Miskar Races
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 This is written as a **worldbuilder’s internal reference**, not prose for players.  
 It intentionally over-explains motivations and consequences.
 

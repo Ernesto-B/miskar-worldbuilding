@@ -1,11 +1,11 @@
 # Miskar
 
-Start here. Pages under `content/` are published to the website; everything else is not built into it.
+Start here. Pages under `content/` are published to the website; everything else is not built into it. Spoiler pages live in `content/spoilers/`.
 
 ## World (published)
 [[content/index|DM Portal]] lists every region, system and NPC page.
 
-## History and canon (DM only)
+## History and canon (published, marked as spoilers)
 | Looking for | Page |
 |---|---|
 | What happened when, and open conflicts | [[Miskar Timeline]] |

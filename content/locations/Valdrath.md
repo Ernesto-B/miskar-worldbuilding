@@ -7,6 +7,9 @@ tags: [location, region]
 aliases: [Valdrath]
 ---
 
+> [!warning] Contains DM spoilers
+> Parts of this page reveal hidden truths about this region.
+
 **Related Regions:** [[Aldenmere]] · [[Solanthis]] · [[Ossia]] · [[Varek Sond]]
 
 **Religion:** [[The Three Pillars]] (Order-aligned, contested)

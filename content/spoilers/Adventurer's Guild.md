@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Adventurer's Guild"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Adventurer's Guild
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 # The Adventurer’s Guild of Miskar (DM-Only System Dossier)
 
 ## 0) Purpose of this document

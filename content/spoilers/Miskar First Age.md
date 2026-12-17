@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Miskar First Age"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Miskar First Age
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 # The First Age of Miskar
 
 ## Canon Reference Document
@@ -430,4 +443,3 @@ This tension becomes the foundation of Second Age politics, theology, and confli
 5. What exactly is happening inside Amon Gûl during the Second Age as the Grey thickens?
 
 ---
-

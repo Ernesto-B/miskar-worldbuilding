@@ -7,6 +7,9 @@ tags: [location, region]
 aliases: [Aldenmere]
 ---
 
+> [!warning] Contains DM spoilers
+> Parts of this page reveal hidden truths about this region.
+
 **Related Regions:** [[Ossia]] · [[Ghrathmark]] · [[Valdrath]] · [[Solanthis]]
 
 **Religion:** [[The Three Pillars]] (Celestial Order)

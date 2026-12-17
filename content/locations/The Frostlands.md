@@ -7,6 +7,9 @@ tags: [location, region]
 aliases: [The Frostlands, Frostlands]
 ---
 
+> [!warning] Contains DM spoilers
+> Parts of this page reveal hidden truths about this region.
+
 **Related Regions:** [[Ghrathmark]] · [[Valdrath]] · [[Varek Sond]]
 
 **Approach:** Via Thornhallow through the Coldwall Mountains (surface) or Nightlands routes

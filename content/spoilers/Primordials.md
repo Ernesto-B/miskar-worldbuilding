@@ -1,3 +1,16 @@
+---
+title: "⚠ SPOILERS: Primordials"
+type: world
+region: global
+status: canon
+tags: [spoilers]
+aliases:
+  - Primordials
+---
+
+> [!danger] SPOILERS: players, stop here
+> This page is for the DM. It reveals hidden truths about the world and can ruin discoveries in the campaign.
+
 # The Primordials
 
 **DM only.** Formerly called the "Old Gods".
